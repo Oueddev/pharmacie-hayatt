@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pharmacie HAYATT — Belle-Ville, Bobo-Dioulasso | Garde, conseil, ordonnances</title>
+<meta name="description" content="Pharmacie HAYATT, Belle-Ville route de Nasso, Bobo-Dioulasso. Horaires, pharmacie de garde, ordonnances, prise de tension, matériel médical, bébé et dermo-cosmétique. Conseil sur place et par WhatsApp.">
+<link rel="canonical" href="https://oueddev.github.io/pharmacie-hayatt/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pharmacie HAYATT — Bobo-Dioulasso">
+<meta property="og:description" content="Belle-Ville, route de Nasso. Ouvert 7j/7, garde une semaine sur trois. Conseil, ordonnances, tension, bébé, matériel médical.">
+<meta property="og:image" content="https://oueddev.github.io/pharmacie-hayatt/img/1.jpg">
+<meta name="theme-color" content="#0B3527">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--pin:#0B3527;--foret:#155845;--sauge:#A8BFA9;--sauge2:#DCE7DA;--ivoire:#FBF7EF;--or:#C8A24A;--or2:#E7CE94;--encre:#16241C;--gris:#5C6B60;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--ivoire);color:var(--encre);font:16.5px/1.7 'DM Sans',system-ui,sans-serif;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1280px;margin:0 auto;padding:0 24px}
+.serif{font-family:'Instrument Serif',Georgia,serif;font-weight:400;letter-spacing:-.01em;line-height:1.02}
+h2{font-family:'Instrument Serif',Georgia,serif;font-size:clamp(32px,4.4vw,52px);line-height:1.04;font-weight:400}
+h2 em{font-style:italic;color:var(--foret)}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--foret);font-weight:700}
+.kicker:before{content:"";width:26px;height:1px;background:var(--or)}
+/* top */
+.top{background:var(--pin);color:#E9F1E7;font-size:12.5px}
+.top .wrap{display:flex;justify-content:space-between;gap:14px;padding:8px 24px;flex-wrap:wrap}
+.top b{color:var(--or2);font-weight:600}
+header{position:sticky;top:0;z-index:80;background:rgba(251,247,239,.92);backdrop-filter:blur(14px);border-bottom:1px solid rgba(11,53,39,.12)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;height:78px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand svg{width:46px;height:46px;flex:0 0 auto}
+.bname{display:flex;flex-direction:column;line-height:1.05}
+.bname b{font-size:16.5px;letter-spacing:.06em;color:var(--pin)}
+.bname span{font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--gris)}
+nav.links{display:flex;gap:24px;font-size:14.5px}
+nav.links a{text-decoration:none;color:#2C3A31;position:relative;padding:4px 0}
+nav.links a:after{content:"";position:absolute;left:0;right:100%;bottom:0;height:1px;background:var(--or);transition:right .3s}
+nav.links a:hover:after{right:0}
+.hact{display:flex;align-items:center;gap:10px}
+.tel{display:flex;flex-direction:column;align-items:flex-end;line-height:1.2;text-decoration:none}
+.tel small{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--gris)}
+.tel b{font-size:15px;color:var(--pin)}
+.btn{display:inline-flex;align-items:center;gap:9px;background:var(--pin);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:13px 20px;border-radius:2px;transition:.25s;border:1px solid var(--pin)}
+.btn:hover{background:var(--foret)}
+.btn.or{background:var(--or);border-color:var(--or);color:#241B08}
+.btn.line{background:transparent;color:var(--pin)}
+.btn.line:hover{background:rgba(11,53,39,.06)}
+/* hero */
+.hero{position:relative;overflow:hidden;background:var(--ivoire)}
+.hero .grid{display:grid;grid-template-columns:1.02fr 1fr;min-height:min(78vh,660px)}
+.hleft{padding:64px 48px 56px 24px;max-width:640px;margin-left:auto;display:flex;flex-direction:column;justify-content:center}
+.hero h1{font-family:'Instrument Serif',Georgia,serif;font-size:clamp(44px,6vw,78px);line-height:.98;letter-spacing:-.02em;color:var(--pin)}
+.hero h1 em{font-style:italic;color:var(--foret)}
+.hero p.lead{margin-top:22px;font-size:17.5px;color:#3A4A40;max-width:44ch}
+.tasks{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:30px}
+.task{border:1px solid rgba(11,53,39,.18);background:#fff;text-decoration:none;padding:14px 12px;display:flex;flex-direction:column;gap:6px;transition:.25s}
+.task:hover{border-color:var(--or);transform:translateY(-2px)}
+.task b{font-size:13.5px;color:var(--pin)}
+.task span{font-size:11.5px;color:var(--gris)}
+.task i{font-style:normal;color:var(--or);font-size:17px}
+.hright{position:relative;background:var(--pin)}
+.hright img{width:100%;height:100%;object-fit:cover;min-height:340px;animation:kb 38s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.09)}}
+.hright .stamp{position:absolute;left:26px;bottom:26px;background:rgba(251,247,239,.95);padding:14px 18px;max-width:250px;border-left:3px solid var(--or)}
+.stamp b{font-family:'Instrument Serif',serif;font-size:26px;color:var(--pin);display:block;line-height:1}
+.stamp span{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gris)}
+/* garde band */
+.garde{background:linear-gradient(100deg,#0B3527,#155845,#2A6B52,#155845,#0B3527);background-size:320% 100%;animation:drift 46s ease-in-out infinite;color:#F3F7F1}
+@keyframes drift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+.garde .wrap{display:grid;grid-template-columns:auto 1fr auto;gap:26px;align-items:center;padding:22px 24px}
+.gdot{width:10px;height:10px;border-radius:50%;background:var(--or2);box-shadow:0 0 0 0 rgba(231,206,148,.7);animation:pulse 2.6s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(231,206,148,.55)}70%{box-shadow:0 0 0 14px rgba(231,206,148,0)}100%{box-shadow:0 0 0 0 rgba(231,206,148,0)}}
+.garde b{font-family:'Instrument Serif',serif;font-size:22px;letter-spacing:.01em}
+.garde p{font-size:13.5px;color:#D6E4D4;margin-top:2px}
+.garde a{color:var(--or2);font-size:13.5px;text-decoration:none;border-bottom:1px solid rgba(231,206,148,.5);white-space:nowrap}
+/* sections */
+section{padding:78px 0}
+.shead{display:flex;justify-content:space-between;align-items:flex-end;gap:26px;flex-wrap:wrap;margin-bottom:34px}
+.shead p{max-width:46ch;color:var(--gris);font-size:15.5px}
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(11,53,39,.14);border:1px solid rgba(11,53,39,.14)}
+.svc a{background:#fff;padding:30px 26px;text-decoration:none;display:flex;flex-direction:column;gap:10px;transition:.3s;min-height:200px}
+.svc a:hover{background:#F3F7F0}
+.svc .n{font-family:'Instrument Serif',serif;font-size:14px;color:var(--or);letter-spacing:.1em}
+.svc h3{font-size:19px;color:var(--pin)}
+.svc p{font-size:14px;color:var(--gris)}
+.svc .go{margin-top:auto;font-size:12.5px;font-weight:600;color:var(--foret);letter-spacing:.04em}
+/* split */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.split img{width:100%;height:100%;object-fit:cover;max-height:560px}
+.split .ph{position:relative}
+.split .ph figcaption{position:absolute;left:0;bottom:0;background:var(--pin);color:#E9F1E7;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;padding:10px 14px}
+.checklist{list-style:none;display:grid;gap:14px;margin-top:24px}
+.checklist li{display:grid;grid-template-columns:22px 1fr;gap:12px;font-size:15.5px;color:#33443A}
+.checklist li:before{content:"";width:18px;height:18px;border:1px solid var(--or);background:radial-gradient(circle,var(--or) 0 4px,transparent 5px);margin-top:3px}
+/* rayons */
+.rayons{display:grid;grid-template-columns:repeat(12,1fr);gap:12px}
+.rayon{position:relative;overflow:hidden;background:var(--pin)}
+.rayon img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.rayon:hover img{transform:scale(1.05)}
+.rayon span{position:absolute;left:14px;bottom:12px;color:#fff;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;text-shadow:0 2px 10px rgba(0,0,0,.5)}
+.rayon:after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(11,53,39,.62),transparent 55%)}
+.r1{grid-column:span 5;height:330px}.r2{grid-column:span 7;height:330px}
+.r3{grid-column:span 4;height:260px}.r4{grid-column:span 4;height:260px}.r5{grid-column:span 4;height:260px}
+/* spots */
+.spots{display:grid;grid-template-columns:1fr 1fr;gap:12px;background:var(--pin);padding:12px}
+.spot{position:relative;overflow:hidden}
+.spot video{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.spot b{position:absolute;left:14px;bottom:12px;color:#fff;font-size:12.5px;font-weight:600;letter-spacing:.06em;text-shadow:0 2px 10px rgba(0,0,0,.6)}
+/* trust */
+.trust{background:#F3F7F0;border-top:1px solid rgba(11,53,39,.1);border-bottom:1px solid rgba(11,53,39,.1)}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding:34px 24px}
+.t b{font-family:'Instrument Serif',serif;font-size:34px;color:var(--pin);display:block;line-height:1}
+.t span{font-size:12.5px;color:var(--gris)}
+/* faq */
+details{background:#fff;border:1px solid rgba(11,53,39,.14);padding:20px 22px;margin-bottom:8px}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:18px;font-weight:600;color:var(--pin)}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--or);font-size:20px;line-height:1}
+details[open] summary:after{content:"–"}
+details p{margin-top:12px;color:var(--gris);font-size:15px}
+/* contact */
+.contact{background:var(--pin);color:#EAF2E7;padding:80px 0}
+.contact h2{color:#fff}.contact h2 em{color:var(--or2)}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:44px}
+.cbox{display:grid;gap:18px;margin-top:26px}
+.cbox div{border-top:1px solid rgba(255,255,255,.18);padding-top:14px}
+.cbox b{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--or2);margin-bottom:4px}
+.cbox a{color:#fff;text-decoration:none;font-size:16px}
+.map{width:100%;height:290px;border:0;filter:grayscale(.15) contrast(1.02);margin-top:22px}
+.form{background:#FBF7EF;color:var(--encre);padding:28px}
+.form h3{font-family:'Instrument Serif',serif;font-size:26px;color:var(--pin);margin-bottom:4px}
+.form p.s{font-size:13.5px;color:var(--gris);margin-bottom:14px}
+.form label{display:block;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--foret);font-weight:700;margin:14px 0 6px}
+.form input,.form select,.form textarea{width:100%;border:1px solid rgba(11,53,39,.22);background:#fff;padding:12px;font:15px 'DM Sans',sans-serif;color:var(--encre)}
+.form button{margin-top:18px;width:100%;border:0;background:var(--pin);color:#fff;padding:15px;font:600 15px 'DM Sans',sans-serif;cursor:pointer}
+.form button:hover{background:var(--foret)}
+.form .r{font-size:11.5px;color:var(--gris);margin-top:10px}
+footer{background:#08281D;color:#A9BFAC;font-size:12.5px;padding:34px 0 90px}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:26px}
+footer b{color:#fff;font-size:13px}
+footer a{color:#CFE0CB;text-decoration:none;display:block;font-size:12.5px;margin-top:4px}
+.fbot{border-top:1px solid rgba(255,255,255,.14);margin-top:22px;padding-top:16px;font-size:11.5px;color:#8AA491}
+/* mobile bar */
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:90;display:none;grid-template-columns:1fr 1fr;background:var(--pin);border-top:1px solid rgba(255,255,255,.15)}
+.mbar a{padding:15px 10px;text-align:center;color:#fff;text-decoration:none;font-size:14px;font-weight:600}
+.mbar a+a{background:var(--or);color:#241B08}
+@media(max-width:1024px){.hero .grid{grid-template-columns:1fr}.hleft{padding:44px 24px;max-width:none}.hright img{min-height:300px;max-height:420px}.svc{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr;gap:28px}.cgrid{grid-template-columns:1fr}footer .wrap{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){nav.links,.tel{display:none}.hact .btn{display:none}.mbar{display:grid}body{padding-bottom:0}.svc{grid-template-columns:1fr}.rayons{grid-template-columns:1fr 1fr}.r1,.r2,.r3,.r4,.r5{grid-column:span 1;height:190px}.trust .wrap{grid-template-columns:1fr 1fr}.spots{grid-template-columns:1fr}.garde .wrap{grid-template-columns:auto 1fr;gap:14px}.garde a{grid-column:2}.tasks{grid-template-columns:1fr}section{padding:52px 0}}
+@media(prefers-reduced-motion:reduce){.hright img,.garde,.gdot{animation:none}}
+<style>
+.flow{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(11,53,39,.14);border:1px solid rgba(11,53,39,.14)}
+.step{background:#fff;padding:30px 26px;display:flex;flex-direction:column;gap:10px}
+.stepn{font-family:'Instrument Serif',serif;color:var(--or);font-size:15px;letter-spacing:.14em}
+.step h3{font-size:20px;color:var(--pin)}
+.step p{font-size:14px;color:var(--gris)}
+.drop{margin-top:6px;border:1px dashed rgba(11,53,39,.35);background:#F8FBF6;padding:22px 16px;text-align:center;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;transition:.25s}
+.drop:hover{border-color:var(--or);background:#F3F7F0}
+.drop .di{font-size:26px;color:var(--or);line-height:1}
+.drop b{font-size:14px;color:var(--pin)}
+.drop .ds{font-size:11.5px;color:var(--gris)}
+.preview{margin-top:10px;position:relative;border:1px solid rgba(11,53,39,.18)}
+.preview img{width:100%;max-height:220px;object-fit:cover}
+.preview button{position:absolute;right:8px;top:8px;border:0;background:rgba(11,53,39,.86);color:#fff;font-size:11.5px;padding:7px 11px;cursor:pointer}
+.lab{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--foret);font-weight:700;margin-top:8px}
+.inp{width:100%;border:1px solid rgba(11,53,39,.22);background:#fff;padding:12px;font:15px 'DM Sans',sans-serif}
+.btn.big{padding:16px 20px;font-size:15px}
+.hint{font-size:11.5px;color:var(--gris);background:#F8FBF6;border-left:2px solid var(--or);padding:10px 12px}
+.alt{font-size:13px;color:var(--foret);text-decoration:none;border-bottom:1px solid var(--or);align-self:flex-start}
+.after{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:26px}
+.after b{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--foret)}
+.after p{font-size:13.5px;color:var(--gris);margin-top:4px}
+.hgrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:22px}
+.hcard,.gcard{background:#F8FBF6;border:1px solid rgba(11,53,39,.12);padding:30px}
+.hcard h3,.gcard h3{font-family:'Instrument Serif',serif;font-size:24px;color:var(--pin);font-weight:400}
+table.hours{width:100%;border-collapse:collapse;margin-top:16px;font-size:15px}
+table.hours td{padding:11px 0;border-bottom:1px solid rgba(11,53,39,.1)}
+table.hours td+td{text-align:right;font-weight:600;color:var(--pin)}
+table.hours tr.gd td{color:var(--foret);background:rgba(200,162,74,.12);padding-left:10px;padding-right:10px;font-weight:700}
+.fine{font-size:11.5px;color:var(--gris);margin-top:14px;line-height:1.5}
+.gcard{background:linear-gradient(150deg,#0B3527,#155845 55%,#1E6550);color:#EAF2E7;position:relative;overflow:hidden;background-size:220% 220%;animation:drift 52s ease-in-out infinite}
+.gcard h3{color:#fff}
+.gcard p{color:#D3E3D1;font-size:14.5px;margin-top:8px}
+.glive{display:inline-flex;align-items:center;gap:9px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:8px 13px;border-radius:999px;font-size:12px;font-weight:600;margin-bottom:16px}
+.glive .pulse{width:8px;height:8px;border-radius:50%;background:var(--or2);animation:pulse 2.4s infinite}
+.glive.on{background:rgba(200,162,74,.22);border-color:rgba(231,206,148,.6)}
+.cal{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:20px}
+.cal div{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);padding:12px 14px}
+.cal b{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#A9C6A9}
+.cal span{font-size:14.5px;color:#fff;font-weight:600}
+.cal div.hi{background:rgba(231,206,148,.2);border-color:rgba(231,206,148,.55)}
+@media(max-width:900px){.flow{grid-template-columns:1fr}.after{grid-template-columns:1fr}.hgrid{grid-template-columns:1fr}}
+</style></style>
+</head>
+<body>
+
+<div class="top"><div class="wrap"><span>Belle-Ville, route de Nasso · Bobo-Dioulasso</span><span><b>Garde :</b> groupe 3 — vérifiez le calendrier de la ville</span></div></div>
+
+<header><div class="wrap nav">
+<a class="brand" href="#top" aria-label="Pharmacie HAYATT, accueil">
+<svg viewBox="0 0 240 240" role="img" aria-label="Logo Pharmacie HAYATT"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B3527"/><stop offset="1" stop-color="#155845"/></linearGradient><linearGradient id="gd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EBD08A"/><stop offset="1" stop-color="#B78E2C"/></linearGradient></defs><rect x="3" y="3" width="234" height="234" rx="56" fill="url(#lg)"/><rect x="3" y="3" width="234" height="234" rx="56" fill="none" stroke="url(#gd)" stroke-width="2.5"/><path d="M120 34c26 16 40 40 40 66 0 30-18 56-40 84-22-28-40-54-40-84 0-26 14-50 40-66z" fill="none" stroke="#7FA08B" stroke-width="1.8" opacity=".45"/><rect x="108" y="66" width="24" height="108" rx="8" fill="url(#gd)"/><rect x="74" y="108" width="92" height="24" rx="8" fill="url(#gd)"/><path d="M95 92v50M145 92v50M95 117h50" stroke="#0B3527" stroke-width="13" stroke-linecap="square" fill="none"/></svg>
+<span class="bname"><b>PHARMACIE HAYATT</b><span>Bobo-Dioulasso · Belle-Ville</span></span>
+</a>
+<nav class="links"><a href="#services">Services</a><a href="#rayons">Rayons</a><a href="#pharmacie">La pharmacie</a><a href="#ordonnance">Ordonnance</a><a href="#horaires">Horaires</a><a href="#faq">Questions</a><a href="#contact">Contact</a></nav>
+<div class="hact">
+<a class="tel" href="tel:+22620970000"><small>Appeler</small><b>20 97 00 00</b></a>
+<a class="btn" href="https://wa.me/22670287379?text=Bonjour%20Pharmacie%20HAYATT%2C%20j%E2%80%99aimerais%20un%20renseignement.">Écrire sur WhatsApp</a>
+</div>
+</div></header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+<div class="grid">
+<div class="hleft">
+<span class="kicker">Ouvert 7 jours sur 7</span>
+<h1>La pharmacie<br>qui <em>répond</em>,<br>même la nuit.</h1>
+<p class="lead">À Belle-Ville, sur la route de Nasso. Ordonnances, conseil au comptoir, tension et glycémie, matériel médical, bébé et dermo-cosmétique. Un numéro qui sonne, une équipe qui explique.</p>
+<div class="tasks">
+<a class="task" href="tel:+22620970000"><i>☎</i><b>Appeler</b><span>20 97 00 00</span></a>
+<a class="task" href="https://wa.me/22670287379?text=Bonjour%2C%20avez-vous%20ce%20m%C3%A9dicament%20en%20stock%20%3F%20"><i>✆</i><b>Demander un stock</b><span>WhatsApp, réponse en journée</span></a>
+<a class="task" href="https://www.google.com/maps/search/?api=1&query=Pharmacie+HAYATT+Belle-Ville+Bobo-Dioulasso" target="_blank" rel="noopener"><i>➤</i><b>Itinéraire</b><span>Belle-Ville, route de Nasso</span></a>
+</div>
+</div>
+<div class="hright">
+<img src="img/1.jpg" alt="Façade de la pharmacie éclairée le soir, croix verte allumée" fetchpriority="high">
+<div class="stamp"><b>4,1/5</b><span>136 avis Google</span></div>
+</div>
+</div>
+</section>
+
+<div class="garde"><div class="wrap">
+<div class="gdot" aria-hidden="true"></div>
+<div><b>Pharmacie de garde — groupe 3</b><p>À Bobo-Dioulasso, la garde tourne du samedi 8 h au samedi suivant 8 h. Notre groupe assure une semaine sur trois.</p></div>
+<a href="tel:+22620970000">Vérifier la garde de cette semaine →</a>
+</div></div>
+
+<section style="padding:0"><div style="position:relative;overflow:hidden;max-height:520px">
+<img src="img/5.jpg" alt="La croix verte allumée devant la pharmacie, la nuit" style="width:100%;height:520px;object-fit:cover">
+<div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,40,29,.82),rgba(8,40,29,.25) 60%,transparent)"></div>
+<div style="position:absolute;inset:0;display:flex;align-items:center"><div class="wrap" style="width:100%">
+<div style="max-width:520px;color:#fff">
+<span class="kicker" style="color:var(--or2)">La nuit aussi</span>
+<h2 style="color:#fff;margin:14px 0 12px">La croix reste<br><em style="color:var(--or2)">allumée</em>.</h2>
+<p style="color:#DCE9DA;font-size:16px">Pendant sa semaine de garde, l'officine ne ferme pas. Un appel suffit pour savoir si c'est cette semaine, et à quelle heure passer.</p>
+<a class="btn or" style="margin-top:22px" href="tel:+22620970000">Appeler le 20 97 00 00</a>
+</div></div></div>
+</div></section>
+
+<section id="services"><div class="wrap">
+<div class="shead">
+<div><span class="kicker">Ce qu'on fait au comptoir</span><h2 style="margin-top:12px">Six services,<br><em>sans détour</em>.</h2></div>
+<p>La plupart des sites de pharmacie empilent les promesses. Ici, chaque service correspond à ce qui se passe réellement derrière le comptoir, avec le temps que cela prend.</p>
+</div>
+<div class="svc">
+<a href="https://wa.me/22670287379?text=Bonjour%2C%20je%20souhaite%20envoyer%20une%20ordonnance."><span class="n">01</span><h3>Ordonnances</h3><p>Photographiez l'ordonnance sur WhatsApp : on vérifie la disponibilité et on prépare le sachet avant votre arrivée.</p><span class="go">Envoyer une ordonnance →</span></a>
+<a href="#contact"><span class="n">02</span><h3>Conseil au comptoir</h3><p>Posologie, interactions, générique équivalent : on prend le temps d'expliquer, en français ou en langue locale.</p><span class="go">Prendre conseil →</span></a>
+<a href="tel:+22620970000"><span class="n">03</span><h3>Tension & glycémie</h3><p>Mesure sur place, résultat noté sur une fiche, et orientation vers un médecin si la valeur inquiète.</p><span class="go">Passer sans rendez-vous →</span></a>
+<a href="https://wa.me/22670287379?text=Bonjour%2C%20je%20cherche%20du%20mat%C3%A9riel%20m%C3%A9dical%20(tensiom%C3%A8tre%2C%20glucom%C3%A8tre%2C%20b%C3%A9quilles...)."><span class="n">04</span><h3>Matériel médical</h3><p>Tensiomètres, glucomètres et bandelettes, thermomètres, béquilles, attelles, pansements et seringues.</p><span class="go">Demander un modèle →</span></a>
+<a href="#rayons"><span class="n">05</span><h3>Bébé & maman</h3><p>Laits, biberons, couches, sérum physiologique, crèmes de change : le rayon tient en une allée, pas en trois.</p><span class="go">Voir le rayon →</span></a>
+<a href="https://wa.me/22670287379?text=Bonjour%2C%20je%20voudrais%20une%20livraison%20%C3%A0%20domicile.%20Mon%20quartier%20%3A%20"><span class="n">06</span><h3>Livraison à domicile</h3><p>Sur Bobo, pour les commandes préparées à l'avance. On confirme le quartier, le délai et le montant avant de partir.</p><span class="go">Commander une livraison →</span></a>
+</div>
+</div></section>
+
+<section id="pharmacie" style="background:#fff"><div class="wrap split">
+<figure class="ph"><img src="img/2.jpg" alt="Pharmacienne en blouse blanche derrière le comptoir"><figcaption>Le comptoir, côté conseil</figcaption></figure>
+<div>
+<span class="kicker">La maison</span>
+<h2 style="margin:14px 0 18px">Une officine de<br>quartier, <em>tenue</em><br>comme une grande.</h2>
+<p style="color:#3A4A40">Derrière la croix verte de Belle-Ville, il y a une équipe qui connaît ses habitués : la famille qui vient pour le traitement du papa, la maman qui cherche le lait qui convient, le jeune qui veut comprendre pourquoi son antibiotique se prend jusqu'au bout.</p>
+<ul class="checklist">
+<li>Stock contrôlé et chaîne du froid respectée pour les produits qui l'exigent.</li>
+<li>Génériques proposés quand ils sont équivalents, avec l'accord du prescripteur.</li>
+<li>Conseil documenté : on note la tension, on explique le traitement, on réoriente si besoin.</li>
+<li>Un seul interlocuteur du début à la fin, au comptoir comme sur WhatsApp.</li>
+</ul>
+<div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:28px">
+<a class="btn" href="https://wa.me/22670287379?text=Bonjour%2C%20j%E2%80%99ai%20une%20question%20pour%20la%20pharmacienne.">Poser une question</a>
+<a class="btn line" href="#contact">Venir à la pharmacie</a>
+</div>
+</div>
+</div></section>
+
+<section id="rayons"><div class="wrap">
+<div class="shead"><div><span class="kicker">Les rayons</span><h2 style="margin-top:12px">Ce qu'on trouve<br><em>sur place</em>.</h2></div><p>Médicaments, parapharmacie, matériel : les photos montrent l'organisation réelle d'une officine, pas un catalogue de laboratoire.</p></div>
+<div class="rayons">
+<figure class="rayon r1"><img src="img/3.jpg" alt="Rayonnage de médicaments"><span>Médicaments</span></figure>
+<figure class="rayon r2"><img src="img/4.jpg" alt="Remise d'un médicament au comptoir"><span>Comptoir & ordonnances</span></figure>
+<figure class="rayon r3"><img src="img/6.jpg" alt="Rayon bébé"><span>Bébé & maman</span></figure>
+<figure class="rayon r4"><img src="img/7.jpg" alt="Parapharmacie et dermo-cosmétique"><span>Dermo-cosmétique</span></figure>
+<figure class="rayon r5"><img src="img/8.jpg" alt="Prise de tension"><span>Tension & glycémie</span></figure>
+<figure class="rayon" style="grid-column:span 12;height:320px"><img src="img/10.jpg" alt="Façade de la pharmacie le jour, sur la route de Nasso"><span>La façade, route de Nasso</span></figure>
+</div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<div class="shead"><div><span class="kicker">Deux spots</span><h2 style="margin-top:12px">La pharmacie<br><em>en mouvement</em>.</h2></div><p>Deux films de cinq secondes, sans son, faits pour un statut WhatsApp ou l'écran d'accueil de la boutique.</p></div>
+<div class="spots">
+<div class="spot"><video src="vid/1.mp4" autoplay muted loop playsinline preload="metadata"></video><b>La croix, la nuit</b></div>
+<div class="spot"><video src="vid/2.mp4" autoplay muted loop playsinline preload="metadata"></video><b>Le comptoir, le jour</b></div>
+</div>
+</div></section>
+
+<div class="trust"><div class="wrap">
+<div class="t"><b>4,1/5</b><span>136 avis Google</span></div>
+<div class="t"><b>7j/7</b><span>Ouvert toute la semaine</span></div>
+<div class="t"><b>G3</b><span>Garde une semaine sur trois</span></div>
+<div class="t"><b>2</b><span>Numéros : fixe et WhatsApp</span></div>
+</div></div>
+
+<section style="background:#fff"><div class="wrap split">
+<div>
+<span class="kicker">Livraison</span>
+<h2 style="margin:14px 0 18px">Le médicament<br>vient à <em>vous</em>.</h2>
+<p style="color:#3A4A40">Pour les ordonnances préparées à l'avance et les produits de parapharmacie, un coursier part de Belle-Ville vers votre quartier. Rien n'est envoyé sans un message de confirmation : quartier, délai, montant.</p>
+<ul class="checklist">
+<li>Vous envoyez l'ordonnance ou la liste sur WhatsApp.</li>
+<li>On confirme le stock, le prix et le quartier desservi.</li>
+<li>Le coursier part avec le sachet scellé et le reçu.</li>
+</ul>
+<div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:26px">
+<a class="btn" href="https://wa.me/22670287379?text=Bonjour%2C%20je%20voudrais%20une%20livraison.%20Mon%20quartier%20%3A%20">Commander une livraison</a>
+</div>
+</div>
+<figure class="ph"><img src="img/9.jpg" alt="Remise d'un sachet de pharmacie à domicile"><figcaption>Livraison sur Bobo-Dioulasso</figcaption></figure>
+</div></section>
+
+<section id="ordonnance" style="background:linear-gradient(180deg,#F3F7F0,#FBF7EF)"><div class="wrap">
+<div class="shead"><div><span class="kicker">Ordonnance</span><h2 style="margin-top:12px">Envoyez la photo,<br>on <em>vérifie</em>.</h2></div>
+<p>Un traitement prescrit ne se devine pas. Photographiez l'ordonnance, indiquez votre quartier, et la pharmacie répond : produits disponibles, prix, retrait au comptoir ou livraison.</p></div>
+
+<div class="flow">
+<div class="step">
+<div class="stepn">01</div><h3>La photo</h3>
+<p>Une photo nette de l'ordonnance entière, avec le nom du prescripteur et la date visibles.</p>
+<label class="drop" for="rx" id="drop"><input type="file" id="rx" accept="image/*" onchange="showRx(this)" hidden>
+<span class="di">＋</span><b>Choisir une photo</b><span class="ds">JPG ou PNG · reste sur votre téléphone</span></label>
+<div id="preview" class="preview" hidden><img id="pv" alt="Aperçu de l'ordonnance"><button type="button" onclick="clearRx()">Retirer</button></div>
+</div>
+
+<div class="step">
+<div class="stepn">02</div><h3>Le quartier</h3>
+<p>Pour savoir tout de suite si la livraison est possible.</p>
+<label class="lab" for="q">Quartier ou secteur</label>
+<input id="q" class="inp" placeholder="Ex. Belle-Ville, Accart-Ville, Sarfalao…">
+<label class="lab" for="mode">Ce que vous préférez</label>
+<select id="mode" class="inp"><option>Livraison à domicile si possible</option><option>Retrait au comptoir</option></select>
+<label class="lab" for="tel2">Votre numéro (facultatif)</label>
+<input id="tel2" class="inp" inputmode="tel" placeholder="70 00 00 00">
+</div>
+
+<div class="step">
+<div class="stepn">03</div><h3>L'envoi</h3>
+<p>Le message part sur WhatsApp avec le récapitulatif. Il ne reste qu'à joindre la photo, déjà dans votre galerie.</p>
+<button class="btn big" style="width:100%;justify-content:center" onclick="sendRx()">Ouvrir WhatsApp avec ma demande</button>
+<div class="hint" id="hint">La photo n'est pas envoyée par le site : elle reste chez vous jusqu'à ce que vous l'ajoutiez dans la conversation.</div>
+<a class="alt" href="tel:+22620970000">Ou appeler le 20 97 00 00</a>
+</div>
+</div>
+
+<div class="after">
+<div><b>Réponse</b><p>Stock vérifié produit par produit. Si un produit manque, on le dit avant que vous vous déplaciez.</p></div>
+<div><b>Accord</b><p>Prix et mode confirmés par message. Aucun prélèvement, aucun paiement en ligne.</p></div>
+<div><b>Livraison ou retrait</b><p>Coursier si le quartier est desservi, sinon le sachet vous attend au comptoir, prêt.</p></div>
+</div>
+</div></section>
+
+<section id="horaires" style="background:#fff"><div class="wrap">
+<div class="shead"><div><span class="kicker">Horaires & garde</span><h2 style="margin-top:12px">Savoir avant<br>de <em>sortir</em>.</h2></div>
+<p>Une pharmacie fermée coûte un déplacement pour rien. Voici les horaires, et la semaine où la croix reste allumée.</p></div>
+
+<div class="hgrid">
+<div class="hcard">
+<h3>Horaires d'ouverture</h3>
+<table class="hours">
+<tr><td>Lundi – vendredi</td><td>8 h 00 – 20 h 00</td></tr>
+<tr><td>Samedi</td><td>8 h 00 – 20 h 00</td></tr>
+<tr><td>Dimanche</td><td>9 h 00 – 13 h 00</td></tr>
+<tr class="gd"><td>Semaine de garde</td><td>24 h / 24</td></tr>
+</table>
+<p class="fine">Horaires indicatifs d'une officine de quartier : à confirmer avec la pharmacie avant publication.</p>
+</div>
+
+<div class="gcard">
+<div class="glive" id="glive"><span class="pulse"></span><span id="gtxt">Calcul de la semaine…</span></div>
+<h3>Garde — groupe 3</h3>
+<p>À Bobo-Dioulasso, les officines tournent par groupes de garde, du samedi 8 h au samedi suivant 8 h. HAYATT est du groupe 3 : une semaine sur trois.</p>
+<div class="cal" id="cal"></div>
+<a class="btn or" href="tel:+22620970000" style="margin-top:18px">Confirmer par téléphone</a>
+<p class="fine" style="color:#CBE0C6">Calendrier calculé à partir du calendrier de garde publié ; en cas de changement municipal, le standard fait foi.</p>
+</div>
+</div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+<div class="shead"><div><span class="kicker">Questions</span><h2 style="margin-top:12px">Ce qu'on nous<br><em>demande</em>.</h2></div></div>
+<details><summary>Êtes-vous ouverts le dimanche ?</summary><p>Oui, la pharmacie est ouverte sept jours sur sept. Les horaires peuvent varier les jours fériés : un appel au 20 97 00 00 confirme en dix secondes.</p></details>
+<details><summary>Comment savoir si c'est votre semaine de garde ?</summary><p>La garde de Bobo-Dioulasso tourne par groupes, du samedi matin au samedi suivant. La pharmacie HAYATT est du groupe 3. Le calendrier officiel de la ville et notre standard donnent la semaine en cours.</p></details>
+<details><summary>Puis-je envoyer mon ordonnance avant de venir ?</summary><p>Oui. Une photo lisible sur WhatsApp suffit. On vérifie les produits en stock, on signale ce qui manque et on prépare le reste. L'ordonnance originale est demandée au retrait, comme le veut la règle.</p></details>
+<details><summary>Acceptez-vous les assurances et la RAMU ?</summary><p>La pharmacie figure parmi les structures conventionnées de la CNAMU. Apportez votre carte et votre pièce : la part prise en charge est calculée au comptoir.</p></details>
+<details><summary>Livrez-vous à domicile ?</summary><p>Oui, sur Bobo-Dioulasso, pour les commandes préparées à l'avance. Le quartier, le délai et le montant sont confirmés par WhatsApp avant le départ du coursier.</p></details>
+<details><summary>Les prix sont-ils affichés ?</summary><p>Non, et c'est volontaire : les tarifs des médicaments sont encadrés et changent avec les lots et la prise en charge. Le prix exact est donné au comptoir ou par message avant tout paiement.</p></details>
+</div></section>
+
+<div class="contact" id="contact"><div class="wrap cgrid">
+<div>
+<span class="kicker" style="color:var(--or2)">Nous joindre</span>
+<h2 style="margin-top:12px">Passer, appeler,<br><em>écrire</em>.</h2>
+<div class="cbox">
+<div><b>Adresse</b>Belle-Ville, route de Nasso<br>Bobo-Dioulasso, Burkina Faso</div>
+<div><b>Téléphone fixe</b><a href="tel:+22620970000">20 97 00 00</a></div>
+<div><b>WhatsApp</b><a href="https://wa.me/22670287379">70 28 73 79</a></div>
+<div><b>Horaires</b>Lundi au dimanche · 8 h – 20 h, sauf indication contraire au comptoir</div>
+</div>
+<iframe class="map" title="Carte — Pharmacie HAYATT, Belle-Ville, Bobo-Dioulasso" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Pharmacie%20HAYATT%20Belle%20Ville%20Bobo-Dioulasso&t=m&z=15&output=embed"></iframe>
+</div>
+<form class="form" onsubmit="return wa(event)">
+<h3>Écrire à la pharmacie</h3>
+<p class="s">Votre message part directement sur le WhatsApp de l'officine. Ne mettez pas de données de santé sensibles si vous préférez en parler de vive voix.</p>
+<label for="n">Votre nom</label><input id="n" required placeholder="Nom et prénom">
+<label for="s">Sujet</label>
+<select id="s"><option>Disponibilité d'un médicament</option><option>Envoi d'une ordonnance</option><option>Matériel médical</option><option>Livraison à domicile</option><option>Autre question</option></select>
+<label for="m">Message</label><textarea id="m" rows="3" placeholder="Décrivez ce dont vous avez besoin…"></textarea>
+<button type="submit">Envoyer sur WhatsApp</button>
+<p class="r">Aucune donnée n'est stockée sur ce site : le message part directement dans WhatsApp.</p>
+</form>
+</div></div>
+
+<footer><div class="wrap">
+<div><b>Pharmacie HAYATT</b><br>SARL · Belle-Ville, route de Nasso, Bobo-Dioulasso<br>01 BP — Bobo-Dioulasso, Burkina Faso</div>
+<div><b>Accès rapide</b><a href="#services">Services</a><a href="#rayons">Rayons</a><a href="#faq">Questions</a><a href="#contact">Contact</a></div>
+<div><b>Urgence</b><a href="tel:+22620970000">20 97 00 00</a><a href="https://wa.me/22670287379">WhatsApp 70 28 73 79</a><span style="display:block;margin-top:8px">En cas d'urgence vitale, appelez les secours.</span></div>
+<div class="fbot" style="grid-column:1/-1">© 2026 Pharmacie HAYATT. Maquette de démonstration réalisée par Massoud Ouédraogo : horaires, services et photographies d'illustration à valider avec l'officine avant publication.</div>
+</div></footer>
+</main>
+
+<div class="mbar"><a href="tel:+22620970000">Appeler</a><a href="https://wa.me/22670287379?text=Bonjour%20Pharmacie%20HAYATT%2C%20">WhatsApp</a></div>
+
+<script>
+function wa(e){e.preventDefault();
+const n=document.getElementById('n').value.trim(),s=document.getElementById('s').value,m=document.getElementById('m').value.trim();
+const t='Bonjour Pharmacie HAYATT, je suis '+n+'. Sujet : '+s+'. '+(m?m+' ':'')+'Merci de me répondre.';
+window.open('https://wa.me/22670287379?text='+encodeURIComponent(t),'_blank');return false;}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Pharmacy","name":"Pharmacie HAYATT","image":"https://oueddev.github.io/pharmacie-hayatt/img/1.jpg","telephone":"+22620970000","address":{"@type":"PostalAddress","streetAddress":"Belle-Ville, route de Nasso","addressLocality":"Bobo-Dioulasso","addressCountry":"BF"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.1","reviewCount":"136"},"openingHours":"Mo-Su 08:00-20:00","url":"https://oueddev.github.io/pharmacie-hayatt/","priceRange":"Prix encadrés"}
+</script>
+<script>
+/* ordonnance */
+let rxFile=null;
+function showRx(input){const f=input.files&&input.files[0];if(!f)return;
+ if(!/^image\//.test(f.type)){alert('Choisissez une photo (JPG ou PNG).');return;}
+ rxFile=f;const url=URL.createObjectURL(f);document.getElementById('pv').src=url;
+ document.getElementById('preview').hidden=false;document.getElementById('drop').style.display='none';
+ document.getElementById('hint').textContent='Photo prête. Dans WhatsApp, joignez-la avec le trombone avant d\'envoyer le message.';}
+function clearRx(){rxFile=null;document.getElementById('preview').hidden=true;document.getElementById('rx').value='';document.getElementById('drop').style.display='flex';}
+function sendRx(){
+ const q=document.getElementById('q').value.trim(),m=document.getElementById('mode').value,t=document.getElementById('tel2').value.trim();
+ let msg='Bonjour Pharmacie HAYATT, je vous envoie une ordonnance en photo.';
+ if(q)msg+=' Quartier : '+q+'.';
+ msg+=' Je préfère : '+(m.indexOf('Livraison')===0?'la livraison à domicile si le quartier est desservi':'le retrait au comptoir')+'.';
+ if(t)msg+=' Mon numéro : '+t+'.';
+ msg+=' Pouvez-vous vérifier si les produits sont disponibles, me donner le prix et me dire comment procéder ?';
+ if(!rxFile)msg='Bonjour Pharmacie HAYATT, je souhaite envoyer une ordonnance en photo. '+msg.replace('Bonjour Pharmacie HAYATT, ','');
+ window.open('https://wa.me/22670287379?text='+encodeURIComponent(msg),'_blank');
+ document.getElementById('hint').textContent=rxFile?'WhatsApp est ouvert. Joignez la photo avec le trombone, puis envoyez.':'WhatsApp est ouvert. Prenez la photo de l’ordonnance directement dans la conversation.';
+}
+
+/* garde : ancre = semaine du samedi 12 septembre 2026, groupe 3 (calendrier publié) */
+(function(){
+ const anchor=new Date(2026,8,12,8,0,0); // 12 sept 2026, 08:00
+ const now=new Date();
+ const week=Math.floor((now-anchor)/(7*864e5));
+ const idx=((week%3)+3)%3; // 0 = G3
+ const isG3=idx===0;
+ const el=document.getElementById('glive'),tx=document.getElementById('gtxt');
+ if(isG3){el.classList.add('on');tx.textContent='Cette semaine : pharmacie de garde';}
+ else{tx.textContent='Cette semaine : garde assurée par le groupe '+(idx===1?'1':'2');}
+ const months=['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'];
+ const cal=document.getElementById('cal');cal.innerHTML='';
+ for(let i=0;i<4;i++){
+  const s=new Date(anchor.getTime()+((week+i)*7)*864e5);
+  const e=new Date(s.getTime()+7*864e5);
+  const g=((i%3)+3)%3===0;
+  const d=document.createElement('div');if(g)d.className='hi';
+  d.innerHTML='<b>Semaine '+(i===0?'en cours':'à venir')+'</b><span>'+s.getDate()+' '+months[s.getMonth()]+' → '+e.getDate()+' '+months[e.getMonth()]+'</span><b style="margin-top:6px;color:'+(g?'#E7CE94':'#A9C6A9')+'">'+(g?'HAYATT de garde':'Groupe '+(idx===0?(i%3===1?'1':'2'):'—'))+'</b>';
+  cal.appendChild(d);
+ }
+})();
+</script>
+</body>
+</html>
